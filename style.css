@@ -1,0 +1,68 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #050505;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#gameCanvas {
+    display: block;
+}
+
+#game-ui {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.stats {
+    color: #00f2ff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.5);
+    margin-bottom: 5px;
+}
+
+#progress-container {
+    width: 200px;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #00f2ff;
+    box-shadow: 0 0 15px #00f2ff;
+}
+
+#menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 40px;
+    border: 2px solid #00f2ff;
+    border-radius: 20px;
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+h1 { font-size: 3rem; margin: 0; letter-spacing: 5px; color: #00f2ff; }
+button {
+    margin-top: 20px;
+    padding: 15px 40px;
+    background: #00f2ff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2rem;
+}

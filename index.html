@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Dash 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-ui">
+        <div class="stats">УРОВЕНЬ: <span id="lvl-num">1</span> / 15</div>
+        <div class="stats">ПОПЫТКИ: <span id="attempts">1</span></div>
+        <div id="progress-container"><div id="progress-bar"></div></div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="menu">
+        <h1>NEON DASH</h1>
+        <p>Нажми пробел или кликни, чтобы прыгнуть</p>
+        <button onclick="startGame()">ИГРАТЬ</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
